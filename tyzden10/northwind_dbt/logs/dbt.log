@@ -1,0 +1,1519 @@
+[0m20:52:13.519576 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000291B59BDC70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000291B65B1220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000291B65B1190>]}
+
+
+============================== 20:52:13.523596 | 76c10a0b-c2c0-476f-82a9-4541e3ae0c70 ==============================
+[0m20:52:13.523596 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m20:52:13.524600 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Daniel\\.dbt', 'invocation_command': 'dbt debug', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\Daniel\\northwind_dbt\\logs'}
+[0m20:52:13.525621 [debug] [MainThread]: Tracking: tracking
+[0m20:52:13.549861 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m20:52:13.549861 [info ] [MainThread]: python version: 3.12.16
+[0m20:52:13.549861 [info ] [MainThread]: python path: C:\Users\Daniel\anaconda3\envs\week10\python.exe
+[0m20:52:13.550867 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m20:52:13.609493 [info ] [MainThread]: Using profiles dir at C:\Users\Daniel\.dbt
+[0m20:52:13.610496 [info ] [MainThread]: Using profiles.yml file at C:\Users\Daniel\.dbt\profiles.yml
+[0m20:52:13.610496 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Daniel\northwind_dbt\dbt_project.yml
+[0m20:52:13.611500 [info ] [MainThread]: adapter type: postgres
+[0m20:52:13.612504 [info ] [MainThread]: adapter version: 1.11.0
+[0m20:52:13.704349 [info ] [MainThread]: Configuration:
+[0m20:52:13.705369 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m20:52:13.705369 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m20:52:13.706373 [info ] [MainThread]: Required dependencies:
+[0m20:52:13.706373 [debug] [MainThread]: Executing "git --help"
+[0m20:52:13.745812 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:52:13.745812 [debug] [MainThread]: STDERR: "b''"
+[0m20:52:13.745812 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:52:13.746816 [info ] [MainThread]: Connection:
+[0m20:52:13.746816 [info ] [MainThread]:   host: localhost
+[0m20:52:13.747820 [info ] [MainThread]:   port: 5432
+[0m20:52:13.747820 [info ] [MainThread]:   user: postgres
+[0m20:52:13.747820 [info ] [MainThread]:   database: northwind_dbt
+[0m20:52:13.747820 [info ] [MainThread]:   schema: dbt
+[0m20:52:13.748826 [info ] [MainThread]:   connect_timeout: 10
+[0m20:52:13.748826 [info ] [MainThread]:   role: None
+[0m20:52:13.748826 [info ] [MainThread]:   search_path: None
+[0m20:52:13.749830 [info ] [MainThread]:   keepalives_idle: 0
+[0m20:52:13.749830 [info ] [MainThread]:   sslmode: None
+[0m20:52:13.749830 [info ] [MainThread]:   sslcert: None
+[0m20:52:13.749830 [info ] [MainThread]:   sslkey: None
+[0m20:52:13.750849 [info ] [MainThread]:   sslrootcert: None
+[0m20:52:13.750849 [info ] [MainThread]:   application_name: dbt
+[0m20:52:13.750849 [info ] [MainThread]:   autocommit: False
+[0m20:52:13.750849 [info ] [MainThread]:   retries: 1
+[0m20:52:13.751854 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m20:52:14.085548 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m20:52:14.350393 [debug] [MainThread]: Using postgres connection "debug"
+[0m20:52:14.351448 [debug] [MainThread]: On debug: select 1 as id
+[0m20:52:14.351448 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:52:14.385786 [debug] [MainThread]: SQL status: SELECT 1 in 0.034 seconds
+[0m20:52:14.386792 [debug] [MainThread]: On debug: Close
+[0m20:52:14.386792 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m20:52:14.386792 [info ] [MainThread]: [32mAll checks passed![0m
+[0m20:52:14.387796 [debug] [MainThread]: Command `dbt debug` succeeded at 20:52:14.387796 after 0.98 seconds
+[0m20:52:14.388801 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m20:52:14.388801 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000291B4342780>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000291B8191DF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000291B8445160>]}
+[0m20:52:14.388801 [debug] [MainThread]: Flushing usage events
+[0m20:52:14.862163 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:09:00.036225 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD951AEA80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD99291190>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD99291370>]}
+
+
+============================== 21:09:00.040272 | 605dbb1d-d1df-4e5b-8687-ec309479b09c ==============================
+[0m21:09:00.040272 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m21:09:00.041353 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\Daniel\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt parse', 'log_path': 'C:\\Users\\Daniel\\northwind_dbt\\logs'}
+[0m21:09:00.041353 [debug] [MainThread]: Tracking: tracking
+[0m21:09:00.248237 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '605dbb1d-d1df-4e5b-8687-ec309479b09c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD9AE8E450>]}
+[0m21:09:00.307397 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '605dbb1d-d1df-4e5b-8687-ec309479b09c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD96900C80>]}
+[0m21:09:00.309407 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m21:09:00.664175 [debug] [MainThread]: checksum: e9a69122f0a173328b3c8ff8621b484c3bc37ce584f7ddf343f4ca8433a7b122, vars: {}, profile: northwind_dbt, target: dev, version: 1.13.0b1
+[0m21:09:00.666188 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m21:09:00.666188 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '605dbb1d-d1df-4e5b-8687-ec309479b09c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD9B0955B0>]}
+[0m21:09:01.869584 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '605dbb1d-d1df-4e5b-8687-ec309479b09c', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD9B6962D0>]}
+[0m21:09:01.872613 [info ] [MainThread]: Performance info: C:\Users\Daniel\northwind_dbt\target\perf_info.json
+[0m21:09:01.955090 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Daniel\northwind_dbt\target\manifest.json
+[0m21:09:01.959534 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Daniel\northwind_dbt\target\semantic_manifest.json
+[0m21:09:02.004400 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Daniel\northwind_dbt\target\osi_document.json
+[0m21:09:02.005582 [debug] [MainThread]: Command `dbt parse` succeeded at 21:09:02.005582 after 2.09 seconds
+[0m21:09:02.005582 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD9AE1CD10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD9ACA3E30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001CD98CF5400>]}
+[0m21:09:02.005582 [debug] [MainThread]: Flushing usage events
+[0m21:09:02.511141 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:09:32.683768 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002132F8DBAD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213313466C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021331231970>]}
+
+
+============================== 21:09:32.687824 | 384af4cb-9106-46bf-9e03-90414fd28e2f ==============================
+[0m21:09:32.687824 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m21:09:32.688828 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Daniel\\.dbt', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'invocation_command': 'dbt build', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\Daniel\\northwind_dbt\\logs'}
+[0m21:09:32.688828 [debug] [MainThread]: Tracking: tracking
+[0m21:09:32.875671 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213315D8380>]}
+[0m21:09:32.934213 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002132E972720>]}
+[0m21:09:32.936238 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m21:09:33.291043 [debug] [MainThread]: checksum: e9a69122f0a173328b3c8ff8621b484c3bc37ce584f7ddf343f4ca8433a7b122, vars: {}, profile: northwind_dbt, target: dev, version: 1.13.0b1
+[0m21:09:33.477029 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m21:09:33.478035 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m21:09:33.478035 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m21:09:33.487069 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213318AEA20>]}
+[0m21:09:33.593154 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Daniel\northwind_dbt\target\manifest.json
+[0m21:09:33.596237 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Daniel\northwind_dbt\target\semantic_manifest.json
+[0m21:09:33.628551 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Daniel\northwind_dbt\target\osi_document.json
+[0m21:09:33.709699 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021331C6AC00>]}
+[0m21:09:33.710705 [info ] [MainThread]: Found 25 models, 8 sources, 480 macros
+[0m21:09:33.713717 [info ] [MainThread]: 
+[0m21:09:33.713717 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m21:09:33.713717 [info ] [MainThread]: 
+[0m21:09:33.714722 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m21:09:33.719841 [debug] [ThreadPool]: Acquiring new postgres connection 'list_northwind_dbt'
+[0m21:09:34.004552 [debug] [ThreadPool]: Using postgres connection "list_northwind_dbt"
+[0m21:09:34.004552 [debug] [ThreadPool]: On list_northwind_dbt: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "connection_name": "list_northwind_dbt"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m21:09:34.004552 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:09:34.041964 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.037 seconds
+[0m21:09:34.043974 [debug] [ThreadPool]: On list_northwind_dbt: Close
+[0m21:09:34.044978 [debug] [ThreadPool]: Using postgres connection "list_northwind_dbt"
+[0m21:09:34.044978 [debug] [ThreadPool]: On list_northwind_dbt: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "connection_name": "list_northwind_dbt"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m21:09:34.045999 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m21:09:34.076302 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.030 seconds
+[0m21:09:34.077306 [debug] [ThreadPool]: On list_northwind_dbt: Close
+[0m21:09:34.079314 [debug] [ThreadPool]: Using postgres connection "list_northwind_dbt"
+[0m21:09:34.080318 [debug] [ThreadPool]: On list_northwind_dbt: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "connection_name": "list_northwind_dbt"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m21:09:34.080318 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m21:09:34.109615 [debug] [ThreadPool]: SQL status: SELECT 5 in 0.029 seconds
+[0m21:09:34.110619 [debug] [ThreadPool]: On list_northwind_dbt: Close
+[0m21:09:34.111692 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind_dbt, now create_northwind_dbt_dbt_silver)
+[0m21:09:34.111692 [debug] [ThreadPool]: Creating schema "database: "northwind_dbt"
+schema: "dbt_silver"
+"
+[0m21:09:34.115711 [debug] [ThreadPool]: Using postgres connection "create_northwind_dbt_dbt_silver"
+[0m21:09:34.116715 [debug] [ThreadPool]: On create_northwind_dbt_dbt_silver: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "connection_name": "create_northwind_dbt_dbt_silver"} */
+create schema if not exists "dbt_silver"
+[0m21:09:34.116715 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m21:09:34.145012 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 0.029 seconds
+[0m21:09:34.146016 [debug] [ThreadPool]: On create_northwind_dbt_dbt_silver: COMMIT
+[0m21:09:34.147020 [debug] [ThreadPool]: Using postgres connection "create_northwind_dbt_dbt_silver"
+[0m21:09:34.147020 [debug] [ThreadPool]: On create_northwind_dbt_dbt_silver: COMMIT
+[0m21:09:34.148024 [debug] [ThreadPool]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:34.148024 [debug] [ThreadPool]: On create_northwind_dbt_dbt_silver: Close
+[0m21:09:34.149028 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_northwind_dbt_dbt_silver, now create_northwind_dbt_dbt_reporting)
+[0m21:09:34.149028 [debug] [ThreadPool]: Creating schema "database: "northwind_dbt"
+schema: "dbt_reporting"
+"
+[0m21:09:34.151054 [debug] [ThreadPool]: Using postgres connection "create_northwind_dbt_dbt_reporting"
+[0m21:09:34.151054 [debug] [ThreadPool]: On create_northwind_dbt_dbt_reporting: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "connection_name": "create_northwind_dbt_dbt_reporting"} */
+create schema if not exists "dbt_reporting"
+[0m21:09:34.151054 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m21:09:34.182365 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 0.031 seconds
+[0m21:09:34.183370 [debug] [ThreadPool]: On create_northwind_dbt_dbt_reporting: COMMIT
+[0m21:09:34.183370 [debug] [ThreadPool]: Using postgres connection "create_northwind_dbt_dbt_reporting"
+[0m21:09:34.183370 [debug] [ThreadPool]: On create_northwind_dbt_dbt_reporting: COMMIT
+[0m21:09:34.184374 [debug] [ThreadPool]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:34.185380 [debug] [ThreadPool]: On create_northwind_dbt_dbt_reporting: Close
+[0m21:09:34.185380 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly create_northwind_dbt_dbt_reporting, now create_northwind_dbt_dbt_gold)
+[0m21:09:34.186384 [debug] [ThreadPool]: Creating schema "database: "northwind_dbt"
+schema: "dbt_gold"
+"
+[0m21:09:34.187502 [debug] [ThreadPool]: Using postgres connection "create_northwind_dbt_dbt_gold"
+[0m21:09:34.188507 [debug] [ThreadPool]: On create_northwind_dbt_dbt_gold: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "connection_name": "create_northwind_dbt_dbt_gold"} */
+create schema if not exists "dbt_gold"
+[0m21:09:34.188507 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m21:09:34.218843 [debug] [ThreadPool]: SQL status: CREATE SCHEMA in 0.031 seconds
+[0m21:09:34.219847 [debug] [ThreadPool]: On create_northwind_dbt_dbt_gold: COMMIT
+[0m21:09:34.220851 [debug] [ThreadPool]: Using postgres connection "create_northwind_dbt_dbt_gold"
+[0m21:09:34.220851 [debug] [ThreadPool]: On create_northwind_dbt_dbt_gold: COMMIT
+[0m21:09:34.221854 [debug] [ThreadPool]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:34.221854 [debug] [ThreadPool]: On create_northwind_dbt_dbt_gold: Close
+[0m21:09:34.223864 [debug] [ThreadPool]: Acquiring new postgres connection 'list_northwind_dbt_dbt_silver'
+[0m21:09:34.228903 [debug] [ThreadPool]: Using postgres connection "list_northwind_dbt_dbt_silver"
+[0m21:09:34.229907 [debug] [ThreadPool]: On list_northwind_dbt_dbt_silver: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "connection_name": "list_northwind_dbt_dbt_silver"} */
+select
+      'northwind_dbt' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'dbt_silver'
+    union all
+    select
+      'northwind_dbt' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'dbt_silver'
+    union all
+    select
+      'northwind_dbt' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'dbt_silver'
+    union all
+    select distinct
+     'northwind_dbt' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'dbt_silver'
+  
+[0m21:09:34.229907 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:09:34.268305 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.038 seconds
+[0m21:09:34.269308 [debug] [ThreadPool]: On list_northwind_dbt_dbt_silver: ROLLBACK
+[0m21:09:34.269308 [debug] [ThreadPool]: On list_northwind_dbt_dbt_silver: Close
+[0m21:09:34.269308 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind_dbt_dbt_silver, now list_northwind_dbt_dbt_reporting)
+[0m21:09:34.271333 [debug] [ThreadPool]: Using postgres connection "list_northwind_dbt_dbt_reporting"
+[0m21:09:34.271333 [debug] [ThreadPool]: On list_northwind_dbt_dbt_reporting: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "connection_name": "list_northwind_dbt_dbt_reporting"} */
+select
+      'northwind_dbt' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'dbt_reporting'
+    union all
+    select
+      'northwind_dbt' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'dbt_reporting'
+    union all
+    select
+      'northwind_dbt' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'dbt_reporting'
+    union all
+    select distinct
+     'northwind_dbt' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'dbt_reporting'
+  
+[0m21:09:34.271333 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m21:09:34.411725 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.141 seconds
+[0m21:09:34.413106 [debug] [ThreadPool]: On list_northwind_dbt_dbt_reporting: ROLLBACK
+[0m21:09:34.414109 [debug] [ThreadPool]: On list_northwind_dbt_dbt_reporting: Close
+[0m21:09:34.414109 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_northwind_dbt_dbt_reporting, now list_northwind_dbt_dbt_gold)
+[0m21:09:34.415112 [debug] [ThreadPool]: Using postgres connection "list_northwind_dbt_dbt_gold"
+[0m21:09:34.416112 [debug] [ThreadPool]: On list_northwind_dbt_dbt_gold: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "connection_name": "list_northwind_dbt_dbt_gold"} */
+select
+      'northwind_dbt' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'dbt_gold'
+    union all
+    select
+      'northwind_dbt' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'dbt_gold'
+    union all
+    select
+      'northwind_dbt' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'dbt_gold'
+    union all
+    select distinct
+     'northwind_dbt' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'dbt_gold'
+  
+[0m21:09:34.416112 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m21:09:34.450797 [debug] [ThreadPool]: SQL status: SELECT 0 in 0.034 seconds
+[0m21:09:34.451798 [debug] [ThreadPool]: On list_northwind_dbt_dbt_gold: ROLLBACK
+[0m21:09:34.451798 [debug] [ThreadPool]: On list_northwind_dbt_dbt_gold: Close
+[0m21:09:34.456010 [debug] [MainThread]: Using postgres connection "master"
+[0m21:09:34.457011 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m21:09:34.457011 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:09:34.488688 [debug] [MainThread]: SQL status: SELECT 0 in 0.032 seconds
+[0m21:09:34.490692 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002132F88F0B0>]}
+[0m21:09:34.490692 [debug] [MainThread]: On master: ROLLBACK
+[0m21:09:34.490692 [debug] [MainThread]: On master: COMMIT
+[0m21:09:34.490692 [debug] [MainThread]: Using postgres connection "master"
+[0m21:09:34.491836 [debug] [MainThread]: On master: COMMIT
+[0m21:09:34.491836 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m21:09:34.491836 [debug] [MainThread]: On master: Close
+[0m21:09:34.496910 [debug] [Thread-1 (]: Began running node model.northwind_dbt.sdim_day_of_the_week
+[0m21:09:34.496910 [info ] [Thread-1 (]: 1 of 25 START sql table model dbt_gold.sdim_day_of_the_week .................... [RUN]
+[0m21:09:34.498111 [debug] [Thread-1 (]: Acquiring new postgres connection 'model.northwind_dbt.sdim_day_of_the_week'
+[0m21:09:34.498111 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.sdim_day_of_the_week
+[0m21:09:34.502276 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.sdim_day_of_the_week"
+[0m21:09:34.504860 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.sdim_day_of_the_week
+[0m21:09:34.536108 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.sdim_day_of_the_week"
+[0m21:09:34.538358 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_day_of_the_week"
+[0m21:09:34.538358 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_day_of_the_week: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_day_of_the_week"} */
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."sdim_day_of_the_week__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    gs.n AS day_of_week_id,
+    TRIM(TO_CHAR(DATE '2024-01-01' + (gs.n - 1), 'Day')) AS day_of_week
+FROM GENERATE_SERIES(1, 7) AS gs(n)
+  );
+  
+[0m21:09:34.538358 [debug] [Thread-1 (]: Opening a new connection, currently in state init
+[0m21:09:34.591422 [debug] [Thread-1 (]: SQL status: SELECT 7 in 0.052 seconds
+[0m21:09:34.598452 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_day_of_the_week"
+[0m21:09:34.599455 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_day_of_the_week: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_day_of_the_week"} */
+alter table "northwind_dbt"."dbt_gold"."sdim_day_of_the_week__dbt_tmp" rename to "sdim_day_of_the_week"
+[0m21:09:34.599455 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:34.613592 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_day_of_the_week: COMMIT
+[0m21:09:34.613592 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_day_of_the_week"
+[0m21:09:34.613592 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_day_of_the_week: COMMIT
+[0m21:09:34.614992 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:34.618997 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_gold"."sdim_day_of_the_week__dbt_backup"
+[0m21:09:34.623000 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_day_of_the_week"
+[0m21:09:34.624001 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_day_of_the_week: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_day_of_the_week"} */
+drop table if exists "northwind_dbt"."dbt_gold"."sdim_day_of_the_week__dbt_backup" cascade
+[0m21:09:34.624001 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:09:34.626405 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_day_of_the_week: Close
+[0m21:09:34.628699 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002132CEA7D40>]}
+[0m21:09:34.628699 [info ] [Thread-1 (]: 1 of 25 OK created sql table model dbt_gold.sdim_day_of_the_week ............... [[32mSELECT 7[0m in 0.13s]
+[0m21:09:34.628699 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.sdim_day_of_the_week
+[0m21:09:34.629997 [debug] [Thread-1 (]: Began running node model.northwind_dbt.sdim_month
+[0m21:09:34.629997 [info ] [Thread-1 (]: 2 of 25 START sql table model dbt_gold.sdim_month .............................. [RUN]
+[0m21:09:34.631178 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.sdim_day_of_the_week, now model.northwind_dbt.sdim_month)
+[0m21:09:34.631178 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.sdim_month
+[0m21:09:34.632179 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.sdim_month"
+[0m21:09:34.633501 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.sdim_month
+[0m21:09:34.636648 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.sdim_month"
+[0m21:09:34.637651 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_month"
+[0m21:09:34.637651 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_month: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_month"} */
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."sdim_month__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    gs.m AS month_id,
+    gs.m AS month,
+    TRIM(TO_CHAR(MAKE_DATE(2000, gs.m, 1), 'Month')) AS month_name
+FROM GENERATE_SERIES(1, 12) AS gs(m)
+  );
+  
+[0m21:09:34.637651 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:34.671924 [debug] [Thread-1 (]: SQL status: SELECT 12 in 0.034 seconds
+[0m21:09:34.675109 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_month"
+[0m21:09:34.675109 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_month: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_month"} */
+alter table "northwind_dbt"."dbt_gold"."sdim_month__dbt_tmp" rename to "sdim_month"
+[0m21:09:34.675109 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:34.677347 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_month: COMMIT
+[0m21:09:34.677347 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_month"
+[0m21:09:34.677347 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_month: COMMIT
+[0m21:09:34.678650 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:34.679665 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_gold"."sdim_month__dbt_backup"
+[0m21:09:34.680664 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_month"
+[0m21:09:34.680664 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_month: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_month"} */
+drop table if exists "northwind_dbt"."dbt_gold"."sdim_month__dbt_backup" cascade
+[0m21:09:34.680664 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:09:34.682152 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_month: Close
+[0m21:09:34.683155 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002132F5BB1A0>]}
+[0m21:09:34.683155 [info ] [Thread-1 (]: 2 of 25 OK created sql table model dbt_gold.sdim_month ......................... [[32mSELECT 12[0m in 0.05s]
+[0m21:09:34.683155 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.sdim_month
+[0m21:09:34.684632 [debug] [Thread-1 (]: Began running node model.northwind_dbt.sdim_quarter
+[0m21:09:34.684632 [info ] [Thread-1 (]: 3 of 25 START sql table model dbt_gold.sdim_quarter ............................ [RUN]
+[0m21:09:34.685635 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.sdim_month, now model.northwind_dbt.sdim_quarter)
+[0m21:09:34.685635 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.sdim_quarter
+[0m21:09:34.686649 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.sdim_quarter"
+[0m21:09:34.687651 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.sdim_quarter
+[0m21:09:34.689823 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.sdim_quarter"
+[0m21:09:34.690980 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_quarter"
+[0m21:09:34.690980 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_quarter: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_quarter"} */
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."sdim_quarter__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    gs.q AS quarter_id,
+    gs.q AS quarter,
+    'Q' || gs.q AS quarter_label
+FROM GENERATE_SERIES(1, 4) AS gs(q)
+  );
+  
+[0m21:09:34.691983 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:34.725621 [debug] [Thread-1 (]: SQL status: SELECT 4 in 0.034 seconds
+[0m21:09:34.727791 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_quarter"
+[0m21:09:34.727791 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_quarter: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_quarter"} */
+alter table "northwind_dbt"."dbt_gold"."sdim_quarter__dbt_tmp" rename to "sdim_quarter"
+[0m21:09:34.728794 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:34.729853 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_quarter: COMMIT
+[0m21:09:34.729853 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_quarter"
+[0m21:09:34.729853 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_quarter: COMMIT
+[0m21:09:34.731445 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:34.733462 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_gold"."sdim_quarter__dbt_backup"
+[0m21:09:34.733462 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_quarter"
+[0m21:09:34.734463 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_quarter: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_quarter"} */
+drop table if exists "northwind_dbt"."dbt_gold"."sdim_quarter__dbt_backup" cascade
+[0m21:09:34.734463 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:09:34.735880 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_quarter: Close
+[0m21:09:34.735880 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213321DD340>]}
+[0m21:09:34.736881 [info ] [Thread-1 (]: 3 of 25 OK created sql table model dbt_gold.sdim_quarter ....................... [[32mSELECT 4[0m in 0.05s]
+[0m21:09:34.736881 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.sdim_quarter
+[0m21:09:34.736881 [debug] [Thread-1 (]: Began running node model.northwind_dbt.stg_categories
+[0m21:09:34.738260 [info ] [Thread-1 (]: 4 of 25 START sql view model dbt_silver.stg_categories ......................... [RUN]
+[0m21:09:34.738260 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.sdim_quarter, now model.northwind_dbt.stg_categories)
+[0m21:09:34.738260 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.stg_categories
+[0m21:09:34.739735 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.stg_categories"
+[0m21:09:34.741790 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.stg_categories
+[0m21:09:34.757052 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.stg_categories"
+[0m21:09:34.758181 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_categories"
+[0m21:09:34.758181 [debug] [Thread-1 (]: On model.northwind_dbt.stg_categories: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_categories"} */
+
+  create view "northwind_dbt"."dbt_silver"."stg_categories__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(categoryid)::INT AS category_id,
+    TRIM(categoryname) AS category_name,
+    TRIM(description) AS description
+FROM "northwind_dbt"."bronze"."categories"
+  );
+[0m21:09:34.759184 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:34.799132 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.040 seconds
+[0m21:09:34.801139 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_categories"
+[0m21:09:34.801139 [debug] [Thread-1 (]: On model.northwind_dbt.stg_categories: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_categories"} */
+alter table "northwind_dbt"."dbt_silver"."stg_categories__dbt_tmp" rename to "stg_categories"
+[0m21:09:34.802143 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:34.803153 [debug] [Thread-1 (]: On model.northwind_dbt.stg_categories: COMMIT
+[0m21:09:34.803153 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_categories"
+[0m21:09:34.803153 [debug] [Thread-1 (]: On model.northwind_dbt.stg_categories: COMMIT
+[0m21:09:34.804664 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:34.805666 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_silver"."stg_categories__dbt_backup"
+[0m21:09:34.808668 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_categories"
+[0m21:09:34.808668 [debug] [Thread-1 (]: On model.northwind_dbt.stg_categories: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_categories"} */
+drop view if exists "northwind_dbt"."dbt_silver"."stg_categories__dbt_backup" cascade
+[0m21:09:34.808668 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m21:09:34.809912 [debug] [Thread-1 (]: On model.northwind_dbt.stg_categories: Close
+[0m21:09:34.810914 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213321C1EB0>]}
+[0m21:09:34.810914 [info ] [Thread-1 (]: 4 of 25 OK created sql view model dbt_silver.stg_categories .................... [[32mCREATE VIEW[0m in 0.07s]
+[0m21:09:34.810914 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.stg_categories
+[0m21:09:34.812372 [debug] [Thread-1 (]: Began running node model.northwind_dbt.stg_customers
+[0m21:09:34.812372 [info ] [Thread-1 (]: 5 of 25 START sql view model dbt_silver.stg_customers .......................... [RUN]
+[0m21:09:34.813400 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.stg_categories, now model.northwind_dbt.stg_customers)
+[0m21:09:34.813400 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.stg_customers
+[0m21:09:34.814405 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.stg_customers"
+[0m21:09:34.815866 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.stg_customers
+[0m21:09:34.817989 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.stg_customers"
+[0m21:09:34.818991 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_customers"
+[0m21:09:34.820074 [debug] [Thread-1 (]: On model.northwind_dbt.stg_customers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_customers"} */
+
+  create view "northwind_dbt"."dbt_silver"."stg_customers__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(customerid)::INT AS customer_id,
+    TRIM(customername) AS customer_name,
+    TRIM(contactname) AS contact_name,
+    TRIM(address) AS address,
+    TRIM(city) AS city,
+    TRIM(postalcode) AS postal_code,
+    TRIM(country) AS country
+FROM "northwind_dbt"."bronze"."customers"
+  );
+[0m21:09:34.820074 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:34.852072 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.032 seconds
+[0m21:09:34.854076 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_customers"
+[0m21:09:34.855077 [debug] [Thread-1 (]: On model.northwind_dbt.stg_customers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_customers"} */
+alter table "northwind_dbt"."dbt_silver"."stg_customers__dbt_tmp" rename to "stg_customers"
+[0m21:09:34.855077 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:34.856548 [debug] [Thread-1 (]: On model.northwind_dbt.stg_customers: COMMIT
+[0m21:09:34.856548 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_customers"
+[0m21:09:34.857548 [debug] [Thread-1 (]: On model.northwind_dbt.stg_customers: COMMIT
+[0m21:09:34.858226 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:34.859315 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_silver"."stg_customers__dbt_backup"
+[0m21:09:34.859315 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_customers"
+[0m21:09:34.860318 [debug] [Thread-1 (]: On model.northwind_dbt.stg_customers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_customers"} */
+drop view if exists "northwind_dbt"."dbt_silver"."stg_customers__dbt_backup" cascade
+[0m21:09:34.860318 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m21:09:34.861321 [debug] [Thread-1 (]: On model.northwind_dbt.stg_customers: Close
+[0m21:09:34.862324 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213321102C0>]}
+[0m21:09:34.862324 [info ] [Thread-1 (]: 5 of 25 OK created sql view model dbt_silver.stg_customers ..................... [[32mCREATE VIEW[0m in 0.05s]
+[0m21:09:34.863325 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.stg_customers
+[0m21:09:34.863325 [debug] [Thread-1 (]: Began running node model.northwind_dbt.stg_employees
+[0m21:09:34.863325 [info ] [Thread-1 (]: 6 of 25 START sql view model dbt_silver.stg_employees .......................... [RUN]
+[0m21:09:34.864476 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.stg_customers, now model.northwind_dbt.stg_employees)
+[0m21:09:34.864476 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.stg_employees
+[0m21:09:34.866484 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.stg_employees"
+[0m21:09:34.867677 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.stg_employees
+[0m21:09:34.869680 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.stg_employees"
+[0m21:09:34.871005 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_employees"
+[0m21:09:34.871005 [debug] [Thread-1 (]: On model.northwind_dbt.stg_employees: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_employees"} */
+
+  create view "northwind_dbt"."dbt_silver"."stg_employees__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(employeeid)::INT AS employee_id,
+    TRIM(lastname) AS last_name,
+    TRIM(firstname) AS first_name,
+    TRIM(birthdate)::DATE AS birthdate
+FROM "northwind_dbt"."bronze"."employees"
+  );
+[0m21:09:34.871005 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:34.901944 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.030 seconds
+[0m21:09:34.903950 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_employees"
+[0m21:09:34.903950 [debug] [Thread-1 (]: On model.northwind_dbt.stg_employees: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_employees"} */
+alter table "northwind_dbt"."dbt_silver"."stg_employees__dbt_tmp" rename to "stg_employees"
+[0m21:09:34.904953 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:34.905957 [debug] [Thread-1 (]: On model.northwind_dbt.stg_employees: COMMIT
+[0m21:09:34.906968 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_employees"
+[0m21:09:34.906968 [debug] [Thread-1 (]: On model.northwind_dbt.stg_employees: COMMIT
+[0m21:09:34.907997 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:34.909074 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_silver"."stg_employees__dbt_backup"
+[0m21:09:34.909074 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_employees"
+[0m21:09:34.910076 [debug] [Thread-1 (]: On model.northwind_dbt.stg_employees: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_employees"} */
+drop view if exists "northwind_dbt"."dbt_silver"."stg_employees__dbt_backup" cascade
+[0m21:09:34.910076 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m21:09:34.911080 [debug] [Thread-1 (]: On model.northwind_dbt.stg_employees: Close
+[0m21:09:34.912083 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213320D78C0>]}
+[0m21:09:34.912083 [info ] [Thread-1 (]: 6 of 25 OK created sql view model dbt_silver.stg_employees ..................... [[32mCREATE VIEW[0m in 0.05s]
+[0m21:09:34.913088 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.stg_employees
+[0m21:09:34.913088 [debug] [Thread-1 (]: Began running node model.northwind_dbt.stg_orderdetails
+[0m21:09:34.914088 [info ] [Thread-1 (]: 7 of 25 START sql view model dbt_silver.stg_orderdetails ....................... [RUN]
+[0m21:09:34.914088 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.stg_employees, now model.northwind_dbt.stg_orderdetails)
+[0m21:09:34.915162 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.stg_orderdetails
+[0m21:09:34.916238 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.stg_orderdetails"
+[0m21:09:34.917242 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.stg_orderdetails
+[0m21:09:34.919259 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.stg_orderdetails"
+[0m21:09:34.920260 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_orderdetails"
+[0m21:09:34.920260 [debug] [Thread-1 (]: On model.northwind_dbt.stg_orderdetails: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_orderdetails"} */
+
+  create view "northwind_dbt"."dbt_silver"."stg_orderdetails__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(orderdetailid)::INT AS order_detail_id,
+    TRIM(orderid)::INT AS order_id,
+    TRIM(productid)::INT AS product_id,
+    TRIM(quantity)::INT AS quantity
+FROM "northwind_dbt"."bronze"."orderdetails"
+  );
+[0m21:09:34.921400 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:34.953587 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.033 seconds
+[0m21:09:34.955593 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_orderdetails"
+[0m21:09:34.955593 [debug] [Thread-1 (]: On model.northwind_dbt.stg_orderdetails: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_orderdetails"} */
+alter table "northwind_dbt"."dbt_silver"."stg_orderdetails__dbt_tmp" rename to "stg_orderdetails"
+[0m21:09:34.956595 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:34.957598 [debug] [Thread-1 (]: On model.northwind_dbt.stg_orderdetails: COMMIT
+[0m21:09:34.957598 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_orderdetails"
+[0m21:09:34.958601 [debug] [Thread-1 (]: On model.northwind_dbt.stg_orderdetails: COMMIT
+[0m21:09:34.958601 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:34.960643 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_silver"."stg_orderdetails__dbt_backup"
+[0m21:09:34.960643 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_orderdetails"
+[0m21:09:34.960643 [debug] [Thread-1 (]: On model.northwind_dbt.stg_orderdetails: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_orderdetails"} */
+drop view if exists "northwind_dbt"."dbt_silver"."stg_orderdetails__dbt_backup" cascade
+[0m21:09:34.961756 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m21:09:34.962759 [debug] [Thread-1 (]: On model.northwind_dbt.stg_orderdetails: Close
+[0m21:09:34.962759 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002133207FC50>]}
+[0m21:09:34.963762 [info ] [Thread-1 (]: 7 of 25 OK created sql view model dbt_silver.stg_orderdetails .................. [[32mCREATE VIEW[0m in 0.05s]
+[0m21:09:34.963762 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.stg_orderdetails
+[0m21:09:34.964763 [debug] [Thread-1 (]: Began running node model.northwind_dbt.stg_orders
+[0m21:09:34.964763 [info ] [Thread-1 (]: 8 of 25 START sql view model dbt_silver.stg_orders ............................. [RUN]
+[0m21:09:34.965943 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.stg_orderdetails, now model.northwind_dbt.stg_orders)
+[0m21:09:34.965943 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.stg_orders
+[0m21:09:34.967033 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.stg_orders"
+[0m21:09:34.968036 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.stg_orders
+[0m21:09:34.970233 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.stg_orders"
+[0m21:09:34.971234 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_orders"
+[0m21:09:34.971234 [debug] [Thread-1 (]: On model.northwind_dbt.stg_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_orders"} */
+
+  create view "northwind_dbt"."dbt_silver"."stg_orders__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(orderid)::INT AS order_id,
+    TRIM(customerid)::INT AS customer_id,
+    TRIM(employeeid)::INT AS employee_id,
+    TRIM(orderdate)::DATE AS order_date,
+    TRIM(shipperid)::INT AS shipper_id
+FROM "northwind_dbt"."bronze"."orders"
+  );
+[0m21:09:34.972427 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.002913 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.031 seconds
+[0m21:09:35.005158 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_orders"
+[0m21:09:35.006159 [debug] [Thread-1 (]: On model.northwind_dbt.stg_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_orders"} */
+alter table "northwind_dbt"."dbt_silver"."stg_orders__dbt_tmp" rename to "stg_orders"
+[0m21:09:35.006159 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.007580 [debug] [Thread-1 (]: On model.northwind_dbt.stg_orders: COMMIT
+[0m21:09:35.007580 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_orders"
+[0m21:09:35.008581 [debug] [Thread-1 (]: On model.northwind_dbt.stg_orders: COMMIT
+[0m21:09:35.009489 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.010504 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_silver"."stg_orders__dbt_backup"
+[0m21:09:35.011505 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_orders"
+[0m21:09:35.011505 [debug] [Thread-1 (]: On model.northwind_dbt.stg_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_orders"} */
+drop view if exists "northwind_dbt"."dbt_silver"."stg_orders__dbt_backup" cascade
+[0m21:09:35.011505 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m21:09:35.012696 [debug] [Thread-1 (]: On model.northwind_dbt.stg_orders: Close
+[0m21:09:35.013698 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021332567260>]}
+[0m21:09:35.013698 [info ] [Thread-1 (]: 8 of 25 OK created sql view model dbt_silver.stg_orders ........................ [[32mCREATE VIEW[0m in 0.05s]
+[0m21:09:35.013698 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.stg_orders
+[0m21:09:35.015183 [debug] [Thread-1 (]: Began running node model.northwind_dbt.stg_products
+[0m21:09:35.015183 [info ] [Thread-1 (]: 9 of 25 START sql view model dbt_silver.stg_products ........................... [RUN]
+[0m21:09:35.016187 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.stg_orders, now model.northwind_dbt.stg_products)
+[0m21:09:35.016187 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.stg_products
+[0m21:09:35.017190 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.stg_products"
+[0m21:09:35.018284 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.stg_products
+[0m21:09:35.021317 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.stg_products"
+[0m21:09:35.022319 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_products"
+[0m21:09:35.022319 [debug] [Thread-1 (]: On model.northwind_dbt.stg_products: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_products"} */
+
+  create view "northwind_dbt"."dbt_silver"."stg_products__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(productid)::INT AS product_id,
+    TRIM(productname) AS product_name,
+    TRIM(supplierid)::INT AS supplier_id,
+    TRIM(categoryid)::INT AS category_id,
+    TRIM(unit) AS unit,
+    REPLACE(TRIM(price), ',', '.')::NUMERIC(10,2) AS price
+FROM "northwind_dbt"."bronze"."products"
+  );
+[0m21:09:35.023332 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.055891 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.033 seconds
+[0m21:09:35.058064 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_products"
+[0m21:09:35.058064 [debug] [Thread-1 (]: On model.northwind_dbt.stg_products: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_products"} */
+alter table "northwind_dbt"."dbt_silver"."stg_products__dbt_tmp" rename to "stg_products"
+[0m21:09:35.058064 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.060070 [debug] [Thread-1 (]: On model.northwind_dbt.stg_products: COMMIT
+[0m21:09:35.060070 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_products"
+[0m21:09:35.060070 [debug] [Thread-1 (]: On model.northwind_dbt.stg_products: COMMIT
+[0m21:09:35.061417 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.062419 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_silver"."stg_products__dbt_backup"
+[0m21:09:35.063420 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_products"
+[0m21:09:35.063420 [debug] [Thread-1 (]: On model.northwind_dbt.stg_products: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_products"} */
+drop view if exists "northwind_dbt"."dbt_silver"."stg_products__dbt_backup" cascade
+[0m21:09:35.063420 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m21:09:35.064568 [debug] [Thread-1 (]: On model.northwind_dbt.stg_products: Close
+[0m21:09:35.065570 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021332564E60>]}
+[0m21:09:35.065570 [info ] [Thread-1 (]: 9 of 25 OK created sql view model dbt_silver.stg_products ...................... [[32mCREATE VIEW[0m in 0.05s]
+[0m21:09:35.065570 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.stg_products
+[0m21:09:35.066965 [debug] [Thread-1 (]: Began running node model.northwind_dbt.stg_shippers
+[0m21:09:35.066965 [info ] [Thread-1 (]: 10 of 25 START sql view model dbt_silver.stg_shippers .......................... [RUN]
+[0m21:09:35.067968 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.stg_products, now model.northwind_dbt.stg_shippers)
+[0m21:09:35.067968 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.stg_shippers
+[0m21:09:35.068985 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.stg_shippers"
+[0m21:09:35.070377 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.stg_shippers
+[0m21:09:35.072697 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.stg_shippers"
+[0m21:09:35.073701 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_shippers"
+[0m21:09:35.073701 [debug] [Thread-1 (]: On model.northwind_dbt.stg_shippers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_shippers"} */
+
+  create view "northwind_dbt"."dbt_silver"."stg_shippers__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(shipperid)::INT AS shipper_id,
+    TRIM(shippername) AS shipper_name,
+    TRIM(phone) AS phone
+FROM "northwind_dbt"."bronze"."shippers"
+  );
+[0m21:09:35.074704 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.105105 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.031 seconds
+[0m21:09:35.107111 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_shippers"
+[0m21:09:35.107111 [debug] [Thread-1 (]: On model.northwind_dbt.stg_shippers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_shippers"} */
+alter table "northwind_dbt"."dbt_silver"."stg_shippers__dbt_tmp" rename to "stg_shippers"
+[0m21:09:35.108197 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.109200 [debug] [Thread-1 (]: On model.northwind_dbt.stg_shippers: COMMIT
+[0m21:09:35.109200 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_shippers"
+[0m21:09:35.110222 [debug] [Thread-1 (]: On model.northwind_dbt.stg_shippers: COMMIT
+[0m21:09:35.111235 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.112236 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_silver"."stg_shippers__dbt_backup"
+[0m21:09:35.113237 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_shippers"
+[0m21:09:35.113237 [debug] [Thread-1 (]: On model.northwind_dbt.stg_shippers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_shippers"} */
+drop view if exists "northwind_dbt"."dbt_silver"."stg_shippers__dbt_backup" cascade
+[0m21:09:35.113237 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m21:09:35.114297 [debug] [Thread-1 (]: On model.northwind_dbt.stg_shippers: Close
+[0m21:09:35.115299 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002133152B110>]}
+[0m21:09:35.115299 [info ] [Thread-1 (]: 10 of 25 OK created sql view model dbt_silver.stg_shippers ..................... [[32mCREATE VIEW[0m in 0.05s]
+[0m21:09:35.116300 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.stg_shippers
+[0m21:09:35.116300 [debug] [Thread-1 (]: Began running node model.northwind_dbt.stg_suppliers
+[0m21:09:35.117384 [info ] [Thread-1 (]: 11 of 25 START sql view model dbt_silver.stg_suppliers ......................... [RUN]
+[0m21:09:35.117384 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.stg_shippers, now model.northwind_dbt.stg_suppliers)
+[0m21:09:35.117384 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.stg_suppliers
+[0m21:09:35.119575 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.stg_suppliers"
+[0m21:09:35.120579 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.stg_suppliers
+[0m21:09:35.122584 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.stg_suppliers"
+[0m21:09:35.123703 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_suppliers"
+[0m21:09:35.123703 [debug] [Thread-1 (]: On model.northwind_dbt.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_suppliers"} */
+
+  create view "northwind_dbt"."dbt_silver"."stg_suppliers__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    TRIM(supplierid)::INT AS supplier_id,
+    TRIM(suppliername) AS supplier_name,
+    TRIM(address) AS address,
+    TRIM(city) AS city,
+    TRIM(postalcode) AS postal_code,
+    TRIM(country) AS country,
+    TRIM(phone) AS phone
+FROM "northwind_dbt"."bronze"."suppliers"
+  );
+[0m21:09:35.123703 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.156526 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.032 seconds
+[0m21:09:35.158532 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_suppliers"
+[0m21:09:35.158532 [debug] [Thread-1 (]: On model.northwind_dbt.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_suppliers"} */
+alter table "northwind_dbt"."dbt_silver"."stg_suppliers__dbt_tmp" rename to "stg_suppliers"
+[0m21:09:35.159534 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.160663 [debug] [Thread-1 (]: On model.northwind_dbt.stg_suppliers: COMMIT
+[0m21:09:35.160663 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_suppliers"
+[0m21:09:35.160663 [debug] [Thread-1 (]: On model.northwind_dbt.stg_suppliers: COMMIT
+[0m21:09:35.162207 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.163218 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_silver"."stg_suppliers__dbt_backup"
+[0m21:09:35.164219 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.stg_suppliers"
+[0m21:09:35.164219 [debug] [Thread-1 (]: On model.northwind_dbt.stg_suppliers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.stg_suppliers"} */
+drop view if exists "northwind_dbt"."dbt_silver"."stg_suppliers__dbt_backup" cascade
+[0m21:09:35.164219 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m21:09:35.165589 [debug] [Thread-1 (]: On model.northwind_dbt.stg_suppliers: Close
+[0m21:09:35.166591 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021332137EF0>]}
+[0m21:09:35.166591 [info ] [Thread-1 (]: 11 of 25 OK created sql view model dbt_silver.stg_suppliers .................... [[32mCREATE VIEW[0m in 0.05s]
+[0m21:09:35.166591 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.stg_suppliers
+[0m21:09:35.167989 [debug] [Thread-1 (]: Began running node model.northwind_dbt.sdim_category
+[0m21:09:35.167989 [info ] [Thread-1 (]: 12 of 25 START sql table model dbt_gold.sdim_category .......................... [RUN]
+[0m21:09:35.168992 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.stg_suppliers, now model.northwind_dbt.sdim_category)
+[0m21:09:35.168992 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.sdim_category
+[0m21:09:35.170994 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.sdim_category"
+[0m21:09:35.170994 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.sdim_category
+[0m21:09:35.174229 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.sdim_category"
+[0m21:09:35.175233 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_category"
+[0m21:09:35.175233 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_category: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_category"} */
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."sdim_category__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    category_id,
+    category_name
+FROM "northwind_dbt"."dbt_silver"."stg_categories"
+  );
+  
+[0m21:09:35.175233 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.211035 [debug] [Thread-1 (]: SQL status: SELECT 8 in 0.035 seconds
+[0m21:09:35.213144 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_category"
+[0m21:09:35.214147 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_category: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_category"} */
+alter table "northwind_dbt"."dbt_gold"."sdim_category__dbt_tmp" rename to "sdim_category"
+[0m21:09:35.215150 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m21:09:35.216290 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_category: COMMIT
+[0m21:09:35.216290 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_category"
+[0m21:09:35.216290 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_category: COMMIT
+[0m21:09:35.217293 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.219296 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_gold"."sdim_category__dbt_backup"
+[0m21:09:35.220297 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_category"
+[0m21:09:35.220297 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_category: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_category"} */
+drop table if exists "northwind_dbt"."dbt_gold"."sdim_category__dbt_backup" cascade
+[0m21:09:35.220297 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:09:35.221392 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_category: Close
+[0m21:09:35.222395 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002132D038C50>]}
+[0m21:09:35.222395 [info ] [Thread-1 (]: 12 of 25 OK created sql table model dbt_gold.sdim_category ..................... [[32mSELECT 8[0m in 0.05s]
+[0m21:09:35.223396 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.sdim_category
+[0m21:09:35.223396 [debug] [Thread-1 (]: Began running node model.northwind_dbt.sdim_address
+[0m21:09:35.224416 [info ] [Thread-1 (]: 13 of 25 START sql table model dbt_gold.sdim_address ........................... [RUN]
+[0m21:09:35.224416 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.sdim_category, now model.northwind_dbt.sdim_address)
+[0m21:09:35.225445 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.sdim_address
+[0m21:09:35.226456 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.sdim_address"
+[0m21:09:35.227564 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.sdim_address
+[0m21:09:35.230597 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.sdim_address"
+[0m21:09:35.231600 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_address"
+[0m21:09:35.231600 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_address: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_address"} */
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."sdim_address__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    ROW_NUMBER() OVER (ORDER BY address)::INT AS address_id,
+    address AS address_name
+FROM (SELECT DISTINCT address FROM "northwind_dbt"."dbt_silver"."stg_customers") a
+  );
+  
+[0m21:09:35.232603 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.269436 [debug] [Thread-1 (]: SQL status: SELECT 91 in 0.037 seconds
+[0m21:09:35.271896 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_address"
+[0m21:09:35.271896 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_address: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_address"} */
+alter table "northwind_dbt"."dbt_gold"."sdim_address__dbt_tmp" rename to "sdim_address"
+[0m21:09:35.272899 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.274017 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_address: COMMIT
+[0m21:09:35.274017 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_address"
+[0m21:09:35.274017 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_address: COMMIT
+[0m21:09:35.275028 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.277061 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_gold"."sdim_address__dbt_backup"
+[0m21:09:35.277061 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_address"
+[0m21:09:35.278061 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_address: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_address"} */
+drop table if exists "northwind_dbt"."dbt_gold"."sdim_address__dbt_backup" cascade
+[0m21:09:35.278061 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:09:35.279398 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_address: Close
+[0m21:09:35.279398 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002132CF78770>]}
+[0m21:09:35.280399 [info ] [Thread-1 (]: 13 of 25 OK created sql table model dbt_gold.sdim_address ...................... [[32mSELECT 91[0m in 0.05s]
+[0m21:09:35.280399 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.sdim_address
+[0m21:09:35.281518 [debug] [Thread-1 (]: Began running node model.northwind_dbt.sdim_city
+[0m21:09:35.281518 [info ] [Thread-1 (]: 14 of 25 START sql table model dbt_gold.sdim_city .............................. [RUN]
+[0m21:09:35.282523 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.sdim_address, now model.northwind_dbt.sdim_city)
+[0m21:09:35.282523 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.sdim_city
+[0m21:09:35.284531 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.sdim_city"
+[0m21:09:35.285549 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.sdim_city
+[0m21:09:35.288608 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.sdim_city"
+[0m21:09:35.289691 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_city"
+[0m21:09:35.289691 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_city: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_city"} */
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."sdim_city__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    ROW_NUMBER() OVER (ORDER BY city, postal_code)::INT AS city_id,
+    city AS city_name,
+    postal_code
+FROM (SELECT DISTINCT city, postal_code FROM "northwind_dbt"."dbt_silver"."stg_customers") c
+  );
+  
+[0m21:09:35.289691 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.327615 [debug] [Thread-1 (]: SQL status: SELECT 87 in 0.037 seconds
+[0m21:09:35.329625 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_city"
+[0m21:09:35.329625 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_city: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_city"} */
+alter table "northwind_dbt"."dbt_gold"."sdim_city__dbt_tmp" rename to "sdim_city"
+[0m21:09:35.329625 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.332077 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_city: COMMIT
+[0m21:09:35.332077 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_city"
+[0m21:09:35.332077 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_city: COMMIT
+[0m21:09:35.333443 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.334447 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_gold"."sdim_city__dbt_backup"
+[0m21:09:35.335573 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_city"
+[0m21:09:35.335573 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_city: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_city"} */
+drop table if exists "northwind_dbt"."dbt_gold"."sdim_city__dbt_backup" cascade
+[0m21:09:35.336578 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:09:35.337585 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_city: Close
+[0m21:09:35.337585 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213318EAE40>]}
+[0m21:09:35.338588 [info ] [Thread-1 (]: 14 of 25 OK created sql table model dbt_gold.sdim_city ......................... [[32mSELECT 87[0m in 0.06s]
+[0m21:09:35.338588 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.sdim_city
+[0m21:09:35.339589 [debug] [Thread-1 (]: Began running node model.northwind_dbt.sdim_country
+[0m21:09:35.339589 [info ] [Thread-1 (]: 15 of 25 START sql table model dbt_gold.sdim_country ........................... [RUN]
+[0m21:09:35.339589 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.sdim_city, now model.northwind_dbt.sdim_country)
+[0m21:09:35.340790 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.sdim_country
+[0m21:09:35.341792 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.sdim_country"
+[0m21:09:35.343178 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.sdim_country
+[0m21:09:35.346220 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.sdim_country"
+[0m21:09:35.347240 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_country"
+[0m21:09:35.347240 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_country: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_country"} */
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."sdim_country__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    ROW_NUMBER() OVER (ORDER BY country)::INT AS country_id,
+    country AS country_name
+FROM (SELECT DISTINCT country FROM "northwind_dbt"."dbt_silver"."stg_customers") c
+  );
+  
+[0m21:09:35.348267 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.385534 [debug] [Thread-1 (]: SQL status: SELECT 21 in 0.038 seconds
+[0m21:09:35.387940 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_country"
+[0m21:09:35.387940 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_country: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_country"} */
+alter table "northwind_dbt"."dbt_gold"."sdim_country__dbt_tmp" rename to "sdim_country"
+[0m21:09:35.388941 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.390128 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_country: COMMIT
+[0m21:09:35.391129 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_country"
+[0m21:09:35.391129 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_country: COMMIT
+[0m21:09:35.392371 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.393374 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_gold"."sdim_country__dbt_backup"
+[0m21:09:35.394375 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_country"
+[0m21:09:35.394375 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_country: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_country"} */
+drop table if exists "northwind_dbt"."dbt_gold"."sdim_country__dbt_backup" cascade
+[0m21:09:35.394375 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:09:35.395546 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_country: Close
+[0m21:09:35.396549 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021332134C50>]}
+[0m21:09:35.397550 [info ] [Thread-1 (]: 15 of 25 OK created sql table model dbt_gold.sdim_country ...................... [[32mSELECT 21[0m in 0.06s]
+[0m21:09:35.397550 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.sdim_country
+[0m21:09:35.397550 [debug] [Thread-1 (]: Began running node model.northwind_dbt.dim_employee
+[0m21:09:35.398900 [info ] [Thread-1 (]: 16 of 25 START sql table model dbt_gold.dim_employee ........................... [RUN]
+[0m21:09:35.398900 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.sdim_country, now model.northwind_dbt.dim_employee)
+[0m21:09:35.400086 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.dim_employee
+[0m21:09:35.402088 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.dim_employee"
+[0m21:09:35.402088 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.dim_employee
+[0m21:09:35.405215 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.dim_employee"
+[0m21:09:35.406216 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_employee"
+[0m21:09:35.406216 [debug] [Thread-1 (]: On model.northwind_dbt.dim_employee: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_employee"} */
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."dim_employee__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    employee_id,
+    last_name,
+    first_name,
+    birthdate
+FROM "northwind_dbt"."dbt_silver"."stg_employees"
+  );
+  
+[0m21:09:35.407497 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.443915 [debug] [Thread-1 (]: SQL status: SELECT 10 in 0.037 seconds
+[0m21:09:35.446355 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_employee"
+[0m21:09:35.446355 [debug] [Thread-1 (]: On model.northwind_dbt.dim_employee: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_employee"} */
+alter table "northwind_dbt"."dbt_gold"."dim_employee__dbt_tmp" rename to "dim_employee"
+[0m21:09:35.447360 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.448365 [debug] [Thread-1 (]: On model.northwind_dbt.dim_employee: COMMIT
+[0m21:09:35.448365 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_employee"
+[0m21:09:35.449369 [debug] [Thread-1 (]: On model.northwind_dbt.dim_employee: COMMIT
+[0m21:09:35.450385 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.452485 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_gold"."dim_employee__dbt_backup"
+[0m21:09:35.452485 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_employee"
+[0m21:09:35.453489 [debug] [Thread-1 (]: On model.northwind_dbt.dim_employee: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_employee"} */
+drop table if exists "northwind_dbt"."dbt_gold"."dim_employee__dbt_backup" cascade
+[0m21:09:35.453489 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:09:35.454498 [debug] [Thread-1 (]: On model.northwind_dbt.dim_employee: Close
+[0m21:09:35.455532 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213320EDC10>]}
+[0m21:09:35.455532 [info ] [Thread-1 (]: 16 of 25 OK created sql table model dbt_gold.dim_employee ...................... [[32mSELECT 10[0m in 0.06s]
+[0m21:09:35.456540 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.dim_employee
+[0m21:09:35.456540 [debug] [Thread-1 (]: Began running node model.northwind_dbt.dim_date
+[0m21:09:35.457544 [info ] [Thread-1 (]: 17 of 25 START sql table model dbt_gold.dim_date ............................... [RUN]
+[0m21:09:35.457544 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.dim_employee, now model.northwind_dbt.dim_date)
+[0m21:09:35.458544 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.dim_date
+[0m21:09:35.459545 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.dim_date"
+[0m21:09:35.460801 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.dim_date
+[0m21:09:35.463818 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.dim_date"
+[0m21:09:35.464831 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_date"
+[0m21:09:35.464831 [debug] [Thread-1 (]: On model.northwind_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_date"} */
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."dim_date__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    TO_CHAR(gs.d, 'YYYYMMDD')::INT AS date_id,
+    gs.d::DATE AS full_date,
+    EXTRACT(day FROM gs.d)::INT AS day,
+    EXTRACT(week FROM gs.d)::INT AS week,
+    EXTRACT(year FROM gs.d)::INT AS year,
+    EXTRACT(month FROM gs.d)::INT AS month_id,
+    EXTRACT(quarter FROM gs.d)::INT AS quarter_id,
+    EXTRACT(isodow FROM gs.d)::INT AS day_of_week_id
+FROM GENERATE_SERIES(
+    (SELECT MIN(order_date) FROM "northwind_dbt"."dbt_silver"."stg_orders"),
+    (SELECT MAX(order_date) FROM "northwind_dbt"."dbt_silver"."stg_orders"),
+    INTERVAL '1 day'
+) AS gs(d)
+  );
+  
+[0m21:09:35.464831 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.500536 [debug] [Thread-1 (]: SQL status: SELECT 224 in 0.036 seconds
+[0m21:09:35.502543 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_date"
+[0m21:09:35.503546 [debug] [Thread-1 (]: On model.northwind_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_date"} */
+alter table "northwind_dbt"."dbt_gold"."dim_date__dbt_tmp" rename to "dim_date"
+[0m21:09:35.503546 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.505562 [debug] [Thread-1 (]: On model.northwind_dbt.dim_date: COMMIT
+[0m21:09:35.505562 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_date"
+[0m21:09:35.505562 [debug] [Thread-1 (]: On model.northwind_dbt.dim_date: COMMIT
+[0m21:09:35.506651 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.507661 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_gold"."dim_date__dbt_backup"
+[0m21:09:35.508664 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_date"
+[0m21:09:35.509667 [debug] [Thread-1 (]: On model.northwind_dbt.dim_date: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_date"} */
+drop table if exists "northwind_dbt"."dbt_gold"."dim_date__dbt_backup" cascade
+[0m21:09:35.509667 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:09:35.510979 [debug] [Thread-1 (]: On model.northwind_dbt.dim_date: Close
+[0m21:09:35.510979 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213320D7C80>]}
+[0m21:09:35.511980 [info ] [Thread-1 (]: 17 of 25 OK created sql table model dbt_gold.dim_date .......................... [[32mSELECT 224[0m in 0.05s]
+[0m21:09:35.511980 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.dim_date
+[0m21:09:35.513097 [debug] [Thread-1 (]: Began running node model.northwind_dbt.dim_shippers
+[0m21:09:35.513097 [info ] [Thread-1 (]: 18 of 25 START sql table model dbt_gold.dim_shippers ........................... [RUN]
+[0m21:09:35.514101 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.dim_date, now model.northwind_dbt.dim_shippers)
+[0m21:09:35.514101 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.dim_shippers
+[0m21:09:35.515506 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.dim_shippers"
+[0m21:09:35.516531 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.dim_shippers
+[0m21:09:35.519658 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.dim_shippers"
+[0m21:09:35.520663 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_shippers"
+[0m21:09:35.520663 [debug] [Thread-1 (]: On model.northwind_dbt.dim_shippers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_shippers"} */
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."dim_shippers__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    shipper_id,
+    shipper_name,
+    phone
+FROM "northwind_dbt"."dbt_silver"."stg_shippers"
+  );
+  
+[0m21:09:35.520663 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.556149 [debug] [Thread-1 (]: SQL status: SELECT 3 in 0.035 seconds
+[0m21:09:35.558153 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_shippers"
+[0m21:09:35.559153 [debug] [Thread-1 (]: On model.northwind_dbt.dim_shippers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_shippers"} */
+alter table "northwind_dbt"."dbt_gold"."dim_shippers__dbt_tmp" rename to "dim_shippers"
+[0m21:09:35.559153 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.561216 [debug] [Thread-1 (]: On model.northwind_dbt.dim_shippers: COMMIT
+[0m21:09:35.561216 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_shippers"
+[0m21:09:35.561216 [debug] [Thread-1 (]: On model.northwind_dbt.dim_shippers: COMMIT
+[0m21:09:35.562712 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.563715 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_gold"."dim_shippers__dbt_backup"
+[0m21:09:35.563715 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_shippers"
+[0m21:09:35.564718 [debug] [Thread-1 (]: On model.northwind_dbt.dim_shippers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_shippers"} */
+drop table if exists "northwind_dbt"."dbt_gold"."dim_shippers__dbt_backup" cascade
+[0m21:09:35.564718 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:09:35.565735 [debug] [Thread-1 (]: On model.northwind_dbt.dim_shippers: Close
+[0m21:09:35.566741 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213321DFE90>]}
+[0m21:09:35.566741 [info ] [Thread-1 (]: 18 of 25 OK created sql table model dbt_gold.dim_shippers ...................... [[32mSELECT 3[0m in 0.05s]
+[0m21:09:35.567745 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.dim_shippers
+[0m21:09:35.567745 [debug] [Thread-1 (]: Began running node model.northwind_dbt.sdim_suppliers
+[0m21:09:35.567745 [info ] [Thread-1 (]: 19 of 25 START sql table model dbt_gold.sdim_suppliers ......................... [RUN]
+[0m21:09:35.568888 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.dim_shippers, now model.northwind_dbt.sdim_suppliers)
+[0m21:09:35.568888 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.sdim_suppliers
+[0m21:09:35.570903 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.sdim_suppliers"
+[0m21:09:35.571904 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.sdim_suppliers
+[0m21:09:35.573906 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.sdim_suppliers"
+[0m21:09:35.575368 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_suppliers"
+[0m21:09:35.575368 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_suppliers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_suppliers"} */
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."sdim_suppliers__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    supplier_id,
+    supplier_name,
+    address,
+    city,
+    country
+FROM "northwind_dbt"."dbt_silver"."stg_suppliers"
+  );
+  
+[0m21:09:35.575368 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.609531 [debug] [Thread-1 (]: SQL status: SELECT 29 in 0.034 seconds
+[0m21:09:35.611684 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_suppliers"
+[0m21:09:35.611684 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_suppliers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_suppliers"} */
+alter table "northwind_dbt"."dbt_gold"."sdim_suppliers__dbt_tmp" rename to "sdim_suppliers"
+[0m21:09:35.612686 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.613822 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_suppliers: COMMIT
+[0m21:09:35.613822 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_suppliers"
+[0m21:09:35.614945 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_suppliers: COMMIT
+[0m21:09:35.614945 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.616952 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_gold"."sdim_suppliers__dbt_backup"
+[0m21:09:35.616952 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.sdim_suppliers"
+[0m21:09:35.617955 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_suppliers: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.sdim_suppliers"} */
+drop table if exists "northwind_dbt"."dbt_gold"."sdim_suppliers__dbt_backup" cascade
+[0m21:09:35.617955 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:09:35.618958 [debug] [Thread-1 (]: On model.northwind_dbt.sdim_suppliers: Close
+[0m21:09:35.619963 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021332566000>]}
+[0m21:09:35.619963 [info ] [Thread-1 (]: 19 of 25 OK created sql table model dbt_gold.sdim_suppliers .................... [[32mSELECT 29[0m in 0.05s]
+[0m21:09:35.620990 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.sdim_suppliers
+[0m21:09:35.620990 [debug] [Thread-1 (]: Began running node model.northwind_dbt.dim_customer
+[0m21:09:35.621995 [info ] [Thread-1 (]: 20 of 25 START sql table model dbt_gold.dim_customer ........................... [RUN]
+[0m21:09:35.621995 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.sdim_suppliers, now model.northwind_dbt.dim_customer)
+[0m21:09:35.621995 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.dim_customer
+[0m21:09:35.625003 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.dim_customer"
+[0m21:09:35.625003 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.dim_customer
+[0m21:09:35.628016 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.dim_customer"
+[0m21:09:35.629020 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_customer"
+[0m21:09:35.630124 [debug] [Thread-1 (]: On model.northwind_dbt.dim_customer: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_customer"} */
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."dim_customer__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    c.customer_id,
+    c.customer_name,
+    a.address_id,
+    ci.city_id,
+    co.country_id
+FROM "northwind_dbt"."dbt_silver"."stg_customers" c
+LEFT JOIN "northwind_dbt"."dbt_gold"."sdim_address" a ON a.address_name = c.address
+LEFT JOIN "northwind_dbt"."dbt_gold"."sdim_city" ci ON ci.city_name = c.city AND ci.postal_code = c.postal_code
+LEFT JOIN "northwind_dbt"."dbt_gold"."sdim_country" co ON co.country_name = c.country
+  );
+  
+[0m21:09:35.630124 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.668515 [debug] [Thread-1 (]: SQL status: SELECT 91 in 0.038 seconds
+[0m21:09:35.670521 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_customer"
+[0m21:09:35.670521 [debug] [Thread-1 (]: On model.northwind_dbt.dim_customer: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_customer"} */
+alter table "northwind_dbt"."dbt_gold"."dim_customer__dbt_tmp" rename to "dim_customer"
+[0m21:09:35.671524 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.672529 [debug] [Thread-1 (]: On model.northwind_dbt.dim_customer: COMMIT
+[0m21:09:35.672529 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_customer"
+[0m21:09:35.673531 [debug] [Thread-1 (]: On model.northwind_dbt.dim_customer: COMMIT
+[0m21:09:35.674536 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.675705 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_gold"."dim_customer__dbt_backup"
+[0m21:09:35.675705 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_customer"
+[0m21:09:35.676709 [debug] [Thread-1 (]: On model.northwind_dbt.dim_customer: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_customer"} */
+drop table if exists "northwind_dbt"."dbt_gold"."dim_customer__dbt_backup" cascade
+[0m21:09:35.676709 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:09:35.677712 [debug] [Thread-1 (]: On model.northwind_dbt.dim_customer: Close
+[0m21:09:35.678715 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213320C7500>]}
+[0m21:09:35.678715 [info ] [Thread-1 (]: 20 of 25 OK created sql table model dbt_gold.dim_customer ...................... [[32mSELECT 91[0m in 0.06s]
+[0m21:09:35.679721 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.dim_customer
+[0m21:09:35.679721 [debug] [Thread-1 (]: Began running node model.northwind_dbt.dim_product
+[0m21:09:35.680754 [info ] [Thread-1 (]: 21 of 25 START sql table model dbt_gold.dim_product ............................ [RUN]
+[0m21:09:35.680754 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.dim_customer, now model.northwind_dbt.dim_product)
+[0m21:09:35.681757 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.dim_product
+[0m21:09:35.683767 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.dim_product"
+[0m21:09:35.684770 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.dim_product
+[0m21:09:35.687781 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.dim_product"
+[0m21:09:35.688784 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_product"
+[0m21:09:35.689788 [debug] [Thread-1 (]: On model.northwind_dbt.dim_product: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_product"} */
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."dim_product__dbt_tmp"
+  
+  
+    as
+  
+  (
+    SELECT
+    p.product_id,
+    p.product_name,
+    p.unit,
+    s.supplier_id,
+    c.category_id
+FROM "northwind_dbt"."dbt_silver"."stg_products" p
+LEFT JOIN "northwind_dbt"."dbt_gold"."sdim_suppliers" s ON s.supplier_id = p.supplier_id
+LEFT JOIN "northwind_dbt"."dbt_gold"."sdim_category" c ON c.category_id = p.category_id
+  );
+  
+[0m21:09:35.689788 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.725304 [debug] [Thread-1 (]: SQL status: SELECT 77 in 0.036 seconds
+[0m21:09:35.728314 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_product"
+[0m21:09:35.728314 [debug] [Thread-1 (]: On model.northwind_dbt.dim_product: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_product"} */
+alter table "northwind_dbt"."dbt_gold"."dim_product__dbt_tmp" rename to "dim_product"
+[0m21:09:35.729317 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.730320 [debug] [Thread-1 (]: On model.northwind_dbt.dim_product: COMMIT
+[0m21:09:35.730320 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_product"
+[0m21:09:35.731323 [debug] [Thread-1 (]: On model.northwind_dbt.dim_product: COMMIT
+[0m21:09:35.731323 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.733332 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_gold"."dim_product__dbt_backup"
+[0m21:09:35.733332 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.dim_product"
+[0m21:09:35.734335 [debug] [Thread-1 (]: On model.northwind_dbt.dim_product: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.dim_product"} */
+drop table if exists "northwind_dbt"."dbt_gold"."dim_product__dbt_backup" cascade
+[0m21:09:35.734335 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:09:35.735338 [debug] [Thread-1 (]: On model.northwind_dbt.dim_product: Close
+[0m21:09:35.736443 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002132F20C980>]}
+[0m21:09:35.736443 [info ] [Thread-1 (]: 21 of 25 OK created sql table model dbt_gold.dim_product ....................... [[32mSELECT 77[0m in 0.06s]
+[0m21:09:35.737446 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.dim_product
+[0m21:09:35.737446 [debug] [Thread-1 (]: Began running node model.northwind_dbt.fact_orders
+[0m21:09:35.738449 [info ] [Thread-1 (]: 22 of 25 START sql table model dbt_gold.fact_orders ............................ [RUN]
+[0m21:09:35.738449 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.dim_product, now model.northwind_dbt.fact_orders)
+[0m21:09:35.739453 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.fact_orders
+[0m21:09:35.743490 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.fact_orders"
+[0m21:09:35.743490 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.fact_orders
+[0m21:09:35.746500 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.fact_orders"
+[0m21:09:35.747503 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.fact_orders"
+[0m21:09:35.747503 [debug] [Thread-1 (]: On model.northwind_dbt.fact_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.fact_orders"} */
+
+  
+    
+
+  create  table "northwind_dbt"."dbt_gold"."fact_orders__dbt_tmp"
+  
+  
+    as
+  
+  (
+    
+
+SELECT
+    od.order_detail_id,
+    od.quantity,
+    p.price AS product_price,
+    dd.date_id,
+    dc.customer_id,
+    de.employee_id,
+    ds.shipper_id,
+    dp.product_id
+FROM "northwind_dbt"."dbt_silver"."stg_orderdetails" od
+JOIN "northwind_dbt"."dbt_silver"."stg_orders" o ON o.order_id = od.order_id
+JOIN "northwind_dbt"."dbt_silver"."stg_products" p ON p.product_id = od.product_id
+JOIN "northwind_dbt"."dbt_gold"."dim_customer" dc ON dc.customer_id = o.customer_id
+JOIN "northwind_dbt"."dbt_gold"."dim_employee" de ON de.employee_id = o.employee_id
+JOIN "northwind_dbt"."dbt_gold"."dim_shippers" ds ON ds.shipper_id = o.shipper_id
+JOIN "northwind_dbt"."dbt_gold"."dim_product" dp ON dp.product_id = od.product_id
+JOIN "northwind_dbt"."dbt_gold"."dim_date" dd ON dd.date_id = TO_CHAR(o.order_date, 'YYYYMMDD')::INT
+  );
+  
+[0m21:09:35.747503 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.789011 [debug] [Thread-1 (]: SQL status: SELECT 518 in 0.041 seconds
+[0m21:09:35.799149 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.fact_orders"
+[0m21:09:35.799149 [debug] [Thread-1 (]: On model.northwind_dbt.fact_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.fact_orders"} */
+
+    create  index if not exists
+  "6dafe68f596e6a1fa1a2b610773766ec"
+  on "northwind_dbt"."dbt_gold"."fact_orders__dbt_tmp" 
+  (date_id)
+  
+[0m21:09:35.802181 [debug] [Thread-1 (]: SQL status: CREATE INDEX in 0.003 seconds
+[0m21:09:35.804191 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.fact_orders"
+[0m21:09:35.804191 [debug] [Thread-1 (]: On model.northwind_dbt.fact_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.fact_orders"} */
+
+    create  index if not exists
+  "51a9f07de37f2b7c76c8d36eedfc8a95"
+  on "northwind_dbt"."dbt_gold"."fact_orders__dbt_tmp" 
+  (customer_id)
+  
+[0m21:09:35.806198 [debug] [Thread-1 (]: SQL status: CREATE INDEX in 0.001 seconds
+[0m21:09:35.807202 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.fact_orders"
+[0m21:09:35.807202 [debug] [Thread-1 (]: On model.northwind_dbt.fact_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.fact_orders"} */
+
+    create  index if not exists
+  "a502aa80cc8208c685ee97b879cd0960"
+  on "northwind_dbt"."dbt_gold"."fact_orders__dbt_tmp" 
+  (employee_id)
+  
+[0m21:09:35.809209 [debug] [Thread-1 (]: SQL status: CREATE INDEX in 0.001 seconds
+[0m21:09:35.810213 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.fact_orders"
+[0m21:09:35.811216 [debug] [Thread-1 (]: On model.northwind_dbt.fact_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.fact_orders"} */
+
+    create  index if not exists
+  "99b0735d92a1e3d47bc071368f0b68ef"
+  on "northwind_dbt"."dbt_gold"."fact_orders__dbt_tmp" 
+  (shipper_id)
+  
+[0m21:09:35.812280 [debug] [Thread-1 (]: SQL status: CREATE INDEX in 0.001 seconds
+[0m21:09:35.814288 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.fact_orders"
+[0m21:09:35.814288 [debug] [Thread-1 (]: On model.northwind_dbt.fact_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.fact_orders"} */
+
+    create  index if not exists
+  "360491a4cd6319a18153a761e109c992"
+  on "northwind_dbt"."dbt_gold"."fact_orders__dbt_tmp" 
+  (product_id)
+  
+[0m21:09:35.816317 [debug] [Thread-1 (]: SQL status: CREATE INDEX in 0.001 seconds
+[0m21:09:35.818324 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.fact_orders"
+[0m21:09:35.818324 [debug] [Thread-1 (]: On model.northwind_dbt.fact_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.fact_orders"} */
+alter table "northwind_dbt"."dbt_gold"."fact_orders__dbt_tmp" rename to "fact_orders"
+[0m21:09:35.818324 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.820331 [debug] [Thread-1 (]: On model.northwind_dbt.fact_orders: COMMIT
+[0m21:09:35.820331 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.fact_orders"
+[0m21:09:35.820331 [debug] [Thread-1 (]: On model.northwind_dbt.fact_orders: COMMIT
+[0m21:09:35.821334 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.823341 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_gold"."fact_orders__dbt_backup"
+[0m21:09:35.823341 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.fact_orders"
+[0m21:09:35.824347 [debug] [Thread-1 (]: On model.northwind_dbt.fact_orders: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.fact_orders"} */
+drop table if exists "northwind_dbt"."dbt_gold"."fact_orders__dbt_backup" cascade
+[0m21:09:35.824347 [debug] [Thread-1 (]: SQL status: DROP TABLE in 0.000 seconds
+[0m21:09:35.825350 [debug] [Thread-1 (]: On model.northwind_dbt.fact_orders: Close
+[0m21:09:35.826354 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213318AC440>]}
+[0m21:09:35.826354 [info ] [Thread-1 (]: 22 of 25 OK created sql table model dbt_gold.fact_orders ....................... [[32mSELECT 518[0m in 0.09s]
+[0m21:09:35.827429 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.fact_orders
+[0m21:09:35.827429 [debug] [Thread-1 (]: Began running node model.northwind_dbt.rpt_revenue_by_category
+[0m21:09:35.828432 [info ] [Thread-1 (]: 23 of 25 START sql view model dbt_reporting.rpt_revenue_by_category ............ [RUN]
+[0m21:09:35.828432 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.fact_orders, now model.northwind_dbt.rpt_revenue_by_category)
+[0m21:09:35.829436 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.rpt_revenue_by_category
+[0m21:09:35.831470 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.rpt_revenue_by_category"
+[0m21:09:35.832473 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.rpt_revenue_by_category
+[0m21:09:35.835486 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.rpt_revenue_by_category"
+[0m21:09:35.836490 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.rpt_revenue_by_category"
+[0m21:09:35.836490 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_revenue_by_category: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.rpt_revenue_by_category"} */
+
+  create view "northwind_dbt"."dbt_reporting"."rpt_revenue_by_category__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    c.category_name,
+    SUM(f.quantity) AS total_quantity,
+    ROUND(SUM(f.quantity * f.product_price), 2) AS revenue
+FROM "northwind_dbt"."dbt_gold"."fact_orders" f
+JOIN "northwind_dbt"."dbt_gold"."dim_product" p ON p.product_id = f.product_id
+JOIN "northwind_dbt"."dbt_gold"."sdim_category" c ON c.category_id = p.category_id
+GROUP BY c.category_name
+  );
+[0m21:09:35.837493 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.880013 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.043 seconds
+[0m21:09:35.883023 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.rpt_revenue_by_category"
+[0m21:09:35.883023 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_revenue_by_category: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.rpt_revenue_by_category"} */
+alter table "northwind_dbt"."dbt_reporting"."rpt_revenue_by_category__dbt_tmp" rename to "rpt_revenue_by_category"
+[0m21:09:35.884027 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.885033 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_revenue_by_category: COMMIT
+[0m21:09:35.885033 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.rpt_revenue_by_category"
+[0m21:09:35.886036 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_revenue_by_category: COMMIT
+[0m21:09:35.887040 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.888141 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_reporting"."rpt_revenue_by_category__dbt_backup"
+[0m21:09:35.889145 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.rpt_revenue_by_category"
+[0m21:09:35.889145 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_revenue_by_category: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.rpt_revenue_by_category"} */
+drop view if exists "northwind_dbt"."dbt_reporting"."rpt_revenue_by_category__dbt_backup" cascade
+[0m21:09:35.890148 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m21:09:35.891175 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_revenue_by_category: Close
+[0m21:09:35.891175 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000213320D57C0>]}
+[0m21:09:35.892179 [info ] [Thread-1 (]: 23 of 25 OK created sql view model dbt_reporting.rpt_revenue_by_category ....... [[32mCREATE VIEW[0m in 0.06s]
+[0m21:09:35.893182 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.rpt_revenue_by_category
+[0m21:09:35.893182 [debug] [Thread-1 (]: Began running node model.northwind_dbt.rpt_revenue_by_month
+[0m21:09:35.893182 [info ] [Thread-1 (]: 24 of 25 START sql view model dbt_reporting.rpt_revenue_by_month ............... [RUN]
+[0m21:09:35.894186 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.rpt_revenue_by_category, now model.northwind_dbt.rpt_revenue_by_month)
+[0m21:09:35.894186 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.rpt_revenue_by_month
+[0m21:09:35.896197 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.rpt_revenue_by_month"
+[0m21:09:35.897200 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.rpt_revenue_by_month
+[0m21:09:35.900211 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.rpt_revenue_by_month"
+[0m21:09:35.901214 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.rpt_revenue_by_month"
+[0m21:09:35.901214 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_revenue_by_month: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.rpt_revenue_by_month"} */
+
+  create view "northwind_dbt"."dbt_reporting"."rpt_revenue_by_month__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    DATE_TRUNC('month', d.full_date)::DATE AS order_month,
+    SUM(f.quantity) AS total_quantity,
+    ROUND(SUM(f.quantity * f.product_price), 2) AS revenue
+FROM "northwind_dbt"."dbt_gold"."fact_orders" f
+JOIN "northwind_dbt"."dbt_gold"."dim_date" d ON d.date_id = f.date_id
+GROUP BY DATE_TRUNC('month', d.full_date)
+  );
+[0m21:09:35.902218 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:35.938905 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.037 seconds
+[0m21:09:35.940912 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.rpt_revenue_by_month"
+[0m21:09:35.940912 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_revenue_by_month: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.rpt_revenue_by_month"} */
+alter table "northwind_dbt"."dbt_reporting"."rpt_revenue_by_month__dbt_tmp" rename to "rpt_revenue_by_month"
+[0m21:09:35.941915 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:35.942919 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_revenue_by_month: COMMIT
+[0m21:09:35.943923 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.rpt_revenue_by_month"
+[0m21:09:35.943923 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_revenue_by_month: COMMIT
+[0m21:09:35.944926 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:35.945931 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_reporting"."rpt_revenue_by_month__dbt_backup"
+[0m21:09:35.946934 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.rpt_revenue_by_month"
+[0m21:09:35.946934 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_revenue_by_month: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.rpt_revenue_by_month"} */
+drop view if exists "northwind_dbt"."dbt_reporting"."rpt_revenue_by_month__dbt_backup" cascade
+[0m21:09:35.947937 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m21:09:35.949030 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_revenue_by_month: Close
+[0m21:09:35.950033 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021332101760>]}
+[0m21:09:36.555341 [debug] [Thread-1 (]: An error was encountered while trying to send an event
+[0m21:09:36.557360 [info ] [Thread-1 (]: 24 of 25 OK created sql view model dbt_reporting.rpt_revenue_by_month .......... [[32mCREATE VIEW[0m in 0.05s]
+[0m21:09:36.557360 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.rpt_revenue_by_month
+[0m21:09:36.558364 [debug] [Thread-1 (]: Began running node model.northwind_dbt.rpt_top_products
+[0m21:09:36.558364 [info ] [Thread-1 (]: 25 of 25 START sql view model dbt_reporting.rpt_top_products ................... [RUN]
+[0m21:09:36.559367 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.northwind_dbt.rpt_revenue_by_month, now model.northwind_dbt.rpt_top_products)
+[0m21:09:36.559367 [debug] [Thread-1 (]: Began compiling node model.northwind_dbt.rpt_top_products
+[0m21:09:36.560631 [debug] [Thread-1 (]: Writing injected SQL for node "model.northwind_dbt.rpt_top_products"
+[0m21:09:36.563421 [debug] [Thread-1 (]: Began executing node model.northwind_dbt.rpt_top_products
+[0m21:09:36.566639 [debug] [Thread-1 (]: Writing runtime sql for node "model.northwind_dbt.rpt_top_products"
+[0m21:09:36.567644 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.rpt_top_products"
+[0m21:09:36.567644 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_top_products: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.rpt_top_products"} */
+
+  create view "northwind_dbt"."dbt_reporting"."rpt_top_products__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    p.product_name,
+    SUM(f.quantity) AS total_quantity,
+    ROUND(SUM(f.quantity * f.product_price), 2) AS revenue
+FROM "northwind_dbt"."dbt_gold"."fact_orders" f
+JOIN "northwind_dbt"."dbt_gold"."dim_product" p ON p.product_id = f.product_id
+GROUP BY p.product_name
+ORDER BY revenue DESC
+LIMIT 10
+  );
+[0m21:09:36.567644 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m21:09:36.599503 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.032 seconds
+[0m21:09:36.601587 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.rpt_top_products"
+[0m21:09:36.601587 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_top_products: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.rpt_top_products"} */
+alter table "northwind_dbt"."dbt_reporting"."rpt_top_products__dbt_tmp" rename to "rpt_top_products"
+[0m21:09:36.602590 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m21:09:36.603594 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_top_products: COMMIT
+[0m21:09:36.604604 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.rpt_top_products"
+[0m21:09:36.604604 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_top_products: COMMIT
+[0m21:09:36.605716 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m21:09:36.606718 [debug] [Thread-1 (]: Applying DROP to: "northwind_dbt"."dbt_reporting"."rpt_top_products__dbt_backup"
+[0m21:09:36.607719 [debug] [Thread-1 (]: Using postgres connection "model.northwind_dbt.rpt_top_products"
+[0m21:09:36.607719 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_top_products: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "northwind_dbt", "target_name": "dev", "node_id": "model.northwind_dbt.rpt_top_products"} */
+drop view if exists "northwind_dbt"."dbt_reporting"."rpt_top_products__dbt_backup" cascade
+[0m21:09:36.607719 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.000 seconds
+[0m21:09:36.608993 [debug] [Thread-1 (]: On model.northwind_dbt.rpt_top_products: Close
+[0m21:09:36.609995 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '384af4cb-9106-46bf-9e03-90414fd28e2f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021332585DC0>]}
+[0m21:09:36.609995 [info ] [Thread-1 (]: 25 of 25 OK created sql view model dbt_reporting.rpt_top_products .............. [[32mCREATE VIEW[0m in 0.05s]
+[0m21:09:36.610996 [debug] [Thread-1 (]: Finished running node model.northwind_dbt.rpt_top_products
+[0m21:09:36.612180 [debug] [MainThread]: On master: COMMIT
+[0m21:09:36.612180 [debug] [MainThread]: Using postgres connection "master"
+[0m21:09:36.612180 [debug] [MainThread]: On master: COMMIT
+[0m21:09:36.612180 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m21:09:36.638886 [debug] [MainThread]: SQL status: COMMIT in 0.027 seconds
+[0m21:09:36.640284 [debug] [MainThread]: On master: Close
+[0m21:09:36.640284 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:09:36.640284 [debug] [MainThread]: Connection 'create_northwind_dbt_dbt_gold' was properly closed.
+[0m21:09:36.641285 [debug] [MainThread]: Connection 'list_northwind_dbt_dbt_gold' was properly closed.
+[0m21:09:36.641285 [debug] [MainThread]: Connection 'model.northwind_dbt.rpt_top_products' was properly closed.
+[0m21:09:36.641285 [info ] [MainThread]: 
+[0m21:09:36.641285 [info ] [MainThread]: Finished running 14 table models, 11 view models in 0 hours 0 minutes and 2.93 seconds (2.93s).
+[0m21:09:36.645032 [debug] [MainThread]: Command end result
+[0m21:09:36.678714 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\Daniel\northwind_dbt\target\manifest.json
+[0m21:09:36.681723 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\Daniel\northwind_dbt\target\semantic_manifest.json
+[0m21:09:36.683861 [debug] [MainThread]: Wrote artifact OsiDocument to C:\Users\Daniel\northwind_dbt\target\osi_document.json
+[0m21:09:36.691034 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\Daniel\northwind_dbt\target\run_results.json
+[0m21:09:36.692038 [info ] [MainThread]: 
+[0m21:09:36.692038 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m21:09:36.692038 [info ] [MainThread]: 
+[0m21:09:36.693041 [info ] [MainThread]: Done. PASS=25 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=25
+[0m21:09:36.694077 [debug] [MainThread]: Command `dbt build` succeeded at 21:09:36.694077 after 4.13 seconds
+[0m21:09:36.694077 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002133154F8C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002132F711A60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002132F92AA80>]}
+[0m21:09:36.694077 [debug] [MainThread]: Flushing usage events
+[0m21:09:37.180602 [debug] [MainThread]: An error was encountered while trying to flush usage events

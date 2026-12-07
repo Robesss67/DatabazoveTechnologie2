@@ -1,0 +1,51 @@
+{
+    "path_count": 160,
+    "parsed_path_count": 160,
+    "static_analysis_path_count": 25,
+    "static_analysis_parsed_path_count": 25,
+    "is_partial_parse_enabled": true,
+    "is_static_analysis_enabled": true,
+    "read_files_elapsed": 0.12671359998057596,
+    "load_macros_elapsed": 0.6064392999978736,
+    "parse_project_elapsed": 0.3684443999954965,
+    "patch_sources_elapsed": 0.021825000003445894,
+    "process_manifest_elapsed": 0.024939399998402223,
+    "load_all_elapsed": 1.2127522000228055,
+    "projects": [
+        {
+            "project_name": "northwind_dbt",
+            "elapsed": 0.3652338999963831,
+            "parsers": [
+                {
+                    "parser": "model",
+                    "elapsed": 0.27901299999211915,
+                    "parsed_path_count": 25
+                },
+                {
+                    "parser": "test",
+                    "elapsed": 0.08495619997847825,
+                    "parsed_path_count": 1
+                }
+            ],
+            "parsed_path_count": 26
+        },
+        {
+            "project_name": "dbt_postgres",
+            "elapsed": 0.0014795999741181731,
+            "parsers": [],
+            "parsed_path_count": 0
+        },
+        {
+            "project_name": "dbt",
+            "elapsed": 0.0016036000160966069,
+            "parsers": [
+                {
+                    "parser": "doc",
+                    "elapsed": 0.00017940002726390958,
+                    "parsed_path_count": 1
+                }
+            ],
+            "parsed_path_count": 1
+        }
+    ]
+}

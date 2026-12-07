@@ -1,0 +1,24 @@
+revenue by country 
+SELECT co.country_name,
+       ROUND(SUM(f.quantity * f.product_price), 2) AS revenue
+FROM dbt_gold.fact_orders f
+JOIN dbt_gold.dim_customer c ON c.customer_id = f.customer_id
+JOIN dbt_gold.sdim_country co ON co.country_id = c.country_id
+GROUP BY co.country_name
+ORDER BY revenue DESC;
+
+sales by employee
+SELECT e.first_name  ' '  e.last_name AS employee_name,
+       ROUND(SUM(f.quantity * f.product_price), 2) AS revenue
+FROM dbt_gold.fact_orders f
+JOIN dbt_gold.dim_employee e ON e.employee_id = f.employee_id
+GROUP BY e.first_name, e.last_name
+ORDER BY revenue DESC;
+
+revenue by shipper
+SELECT s.shipper_name,
+       ROUND(SUM(f.quantity * f.product_price), 2) AS revenue
+FROM dbt_gold.fact_orders f
+JOIN dbt_gold.dim_shippers s ON s.shipper_id = f.shipper_id
+GROUP BY s.shipper_name
+ORDER BY revenue DESC;
